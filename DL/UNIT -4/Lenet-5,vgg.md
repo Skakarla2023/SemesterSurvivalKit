@@ -79,39 +79,8 @@ LeNet-5 contains the following layers:
 - Each output represents one digit from 0 to 9.
 - Identifies the most likely digit.
 
-### **Simple flow of LeNet-5**
+<img width="353" height="336" alt="image" src="https://github.com/user-attachments/assets/3f590375-61bf-4808-8f23-5c562ea6650b" />
 
-**Input Image**
-
-32 × 32 × 1
-
-**C1 – Convolution**
-
-6 feature maps (28 × 28)
-
-**S2 – Average Pooling**
-
-6 feature maps (14 × 14)
-
-**C3 – Convolution**
-
-16 feature maps (10 × 10)
-
-**S4 – Average Pooling**
-
-16 feature maps (5 × 5)
-
-**C5 – Convolution**
-
-120 outputs
-
-**F6 – Fully Connected**
-
-84 neurons
-
-**Output Layer**
-
-10 classes (0–9)
 
 ## **Important Features of LeNet-5**
 
@@ -235,41 +204,10 @@ It consists of 5 convolution blocks followed by 3 fully connected layers.
 - Uses Softmax to produce class probabilities.
 - Predicts the image category.
 
-### **Simple flow of VGG-16**
 
-**Input Image**
+<img width="252" height="253" alt="image" src="https://github.com/user-attachments/assets/ce9984ca-3742-4ed0-ae49-27d29f7e0e51" />
 
-224 × 224 × 3
 
-**Block 1**
-
-2 Conv layers – 64 filters
-
-**Block 2**
-
-2 Conv layers – 128 filters
-
-**Block 3**
-
-3 Conv layers – 256 filters
-
-**Block 4**
-
-3 Conv layers – 512 filters
-
-**Block 5**
-
-3 Conv layers – 512 filters
-
-**3 Fully Connected Layers**
-
-4096 → 4096 → 1000
-
-**Output Layer**
-
-Image Classification
-
-Each convolution block ends with 2 × 2 max pooling.
 
 ## **Important Features of VGG**
 
